@@ -39,7 +39,14 @@ class Program
                     Console.WriteLine("Операция \"*\" пока в разработке.");
                     break;
                 case "6":
-                    Console.WriteLine("Операция \"/\" пока в разработке.");
+                    if (b == 0)
+                    {
+                        Console.WriteLine("Ошибка: деление на ноль невозможно.");
+                    }
+                    else
+                    {
+                        Console.WriteLine($"Результат: {a} / {b} = {a / b}");
+                    }
                     break;
                 case "0":
                     return;
