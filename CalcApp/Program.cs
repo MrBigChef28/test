@@ -50,8 +50,8 @@ class Program
                 case "3":
                     Console.WriteLine($"Результат: {a} + {b} = {a + b}");
                     break;
-                case "4":
-                    Console.WriteLine("Операция \"-\" пока в разработке.");
+               case "4":
+                    Console.WriteLine($"Результат: {a} - {b} = {a - b}");
                     break;
                 case "5":
                     Console.WriteLine("Операция \"*\" пока в разработке.");
