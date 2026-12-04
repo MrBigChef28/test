@@ -36,7 +36,7 @@ class Program
                     Console.WriteLine("Операция \"-\" пока в разработке.");
                     break;
                 case "5":
-                    Console.WriteLine("Операция \"*\" пока в разработке.");
+                    Console.WriteLine($"Результат: {a} * {b} = {a * b}");
                     break;
                 case "6":
                     Console.WriteLine("Операция \"/\" пока в разработке.");
