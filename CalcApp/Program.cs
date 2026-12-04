@@ -48,7 +48,7 @@ class Program
                     }
                     break;
                 case "3":
-                    Console.WriteLine("Операция \"+\" пока в разработке.");
+                    Console.WriteLine($"Результат: {a} + {b} = {a + b}");
                     break;
                 case "4":
                     Console.WriteLine("Операция \"-\" пока в разработке.");
